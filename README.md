@@ -1,11 +1,7 @@
 # izmir-otp-files
 
-İzmir Ulaşım projesinin **büyük ikili dosyalarını barındıran depo.** Kod yok —
-dosya ağacı bilerek boş; içerik [Releases](../../releases) altındadır.
+İzmir Ulaşım projesinin **büyük ikili dosyalarını barındıran depo.
 
-İki dosya burada duruyor çünkü ikisi de GitHub'ın 100 MB'lık dosya sınırının
-üstünde ve git geçmişine girmeleri anlamsız: biri üçüncü taraf bir derleme
-çıktısı, diğeri her veri tazelemesinde yeniden üretilen bir yapı dosyası.
 
 | Dosya | Boyut | Nedir |
 |-------|-------|-------|
@@ -21,7 +17,7 @@ dosya ağacı bilerek boş; içerik [Releases](../../releases) altındadır.
 
 ## Nasıl kullanılıyor
 
-Backend'in Dockerfile'ı imaj derlenirken bu dosyaları çekiyor
+Backend'in Dockerfile'ı imaj derlenirken dosyaları çekiyor
 ([izmir_backend](https://github.com/betulalpaslan/izmir_backend)):
 
 ```dockerfile
